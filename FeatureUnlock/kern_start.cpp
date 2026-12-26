@@ -312,6 +312,14 @@ static void patched_cs_validate_page(vnode_t vp, memory_object_t pager, memory_o
                         if (patch_result_tmp) {
                             patch_result = true;
                         }
+                        patch_result_tmp = searchAndPatch(data, PAGE_SIZE, path, kAirPlaySequoiaReceiverOriginal, kAirPlaySequoiaReceiverPatched, "AirPlay to Mac (Sequoia receiver)", true);
+                        if (patch_result_tmp) {
+                            patch_result = true;
+                        }
+                        patch_result_tmp = searchAndPatch(data, PAGE_SIZE, path, kAirPlaySequoiaWiFiUDMOriginal, kAirPlaySequoiaWiFiUDMPatched, "AirPlay to Mac (WiFiUDM gate)", true);
+                        if (patch_result_tmp) {
+                            patch_result = true;
+                        }
                     }
 
                     // AirPlay to Mac VMM check
